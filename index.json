@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "title": "pi-scenes community presets",
+  "presets": [
+    {
+      "name": "code-matt-pocock",
+      "description": "Built-in: coding with Matt Pocock's grill→spec→tickets workflow",
+      "icon": "🍖",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["coding", "tdd", "grill"]
+    },
+    {
+      "name": "code-poteto",
+      "description": "Built-in: coding with pstack rigor engineering (poteto-mode + 22 principles)",
+      "icon": "🥔",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["coding", "pstack", "rigor"]
+    },
+    {
+      "name": "office",
+      "description": "Built-in: document parsing & generation, internal comms",
+      "icon": "📄",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["office", "docs", "pptx"]
+    },
+    {
+      "name": "pm",
+      "description": "Built-in: competitive research, goal planning, requirement tracking",
+      "icon": "🎯",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["product", "prd", "roadmap"]
+    },
+    {
+      "name": "research",
+      "description": "Built-in: multi-source search, parallel deep dives, academic literature",
+      "icon": "🔍",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["research", "arxiv", "papers"]
+    },
+    {
+      "name": "writing",
+      "description": "Built-in: research, fact-checking, style polish",
+      "icon": "📝",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["writing", "humanizer", "fact-check"]
+    },
+    {
+      "name": "data",
+      "description": "Built-in: table extraction, MCP to databases/BI",
+      "icon": "📊",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["data", "sql", "bi"]
+    },
+    {
+      "name": "learning",
+      "description": "Built-in: internalization, Feynman checks, flashcard review",
+      "icon": "📚",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["learning", "feynman", "flashcards"]
+    },
+    {
+      "name": "productivity",
+      "description": "Built-in: task management and important context capture",
+      "icon": "⚡",
+      "builtin": true,
+      "source": "Feng-H/pi-scenes",
+      "keywords": ["tasks", "todo", "context"]
+    }
+  ]
+}
